@@ -1,0 +1,14 @@
+# KeSidran Library
+
+The text of the books that the KeSidran app downloads when someone adds them to their shelf. Built by
+`scripts/library/build.py` in the app's repository; do not edit these files by hand.
+
+Every book is compared word by word with two other editions before it is published here.
+
+| Book | Text | License |
+|---|---|---|
+| Pirkei Avos | Mishnah: Hebrew Wikisource's vocalized Mishnah, proofread against Vilna 1913 | CC BY-SA 4.0 (Wikisource contributors) |
+| Bartenura on Pirkei Avos | "On Your Way" edition | Public domain |
+| Mesillas Yesharim | Shechem edition | Public domain |
+
+Files under CC BY-SA are shared under the same license: https://creativecommons.org/licenses/by-sa/4.0/
