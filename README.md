@@ -12,5 +12,6 @@ Every book is compared word by word with two other editions before it is publish
 | Mesillas Yesharim | Shechem edition | Public domain |
 | Sefer HaMitzvos (Rambam, Ibn Tibbon) | Warsaw 1883, checked against the Warsaw 1870 printing | Public domain |
 | Kitzur Shulchan Aruch | Leipzig 1924, checked against the Frankfurt printing and three other editions | Public domain |
+| Chofetz Chaim, with Be'er Mayim Chaim | Hebrew Wikisource, corrected on the first printing (Vilna 1873) | CC BY-SA 4.0 (Wikisource contributors) |
 
 Files under CC BY-SA are shared under the same license: https://creativecommons.org/licenses/by-sa/4.0/
