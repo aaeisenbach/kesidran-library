@@ -13,6 +13,6 @@ Every book is compared word by word with two other editions before it is publish
 | Sefer HaMitzvos (Rambam, Ibn Tibbon) | Warsaw 1883, checked against the Warsaw 1870 printing | Public domain |
 | Kitzur Shulchan Aruch | Leipzig 1924, checked against the Frankfurt printing and three other editions | Public domain |
 | Chofetz Chaim, with Be'er Mayim Chaim | Hebrew Wikisource, corrected on the first printing (Vilna 1873) | CC BY-SA 4.0 (Wikisource contributors) |
-| Rambam (Mishneh Torah), Sefer HaMada | A vocalized edition, corrected on the Warsaw 1881 printing | Used by permission for the KeSidran app. Not open for reuse |
+| Rambam (Mishneh Torah), all fourteen sefarim | A vocalized edition, corrected on the Warsaw 1881 and Vilna 1900 printings | Used by permission for the KeSidran app. Not open for reuse |
 
 Files under CC BY-SA are shared under the same license: https://creativecommons.org/licenses/by-sa/4.0/
