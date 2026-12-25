@@ -9,7 +9,7 @@ Every book is compared word by word with two other editions before it is publish
 |---|---|---|
 | Pirkei Avos | Mishnah: Hebrew Wikisource's vocalized Mishnah, proofread against Vilna 1913 | CC BY-SA 4.0 (Wikisource contributors) |
 | Bartenura on Pirkei Avos | "On Your Way" edition | Public domain |
-| Mesillas Yesharim | Shechem edition | Public domain |
+| Mesillas Yesharim | Shechem edition; nekudos from the Sefaria Vocalized Edition | Public domain; nekudos CC0 |
 | Sefer HaMitzvos (Rambam, Ibn Tibbon) | Warsaw 1883, checked against the Warsaw 1870 printing | Public domain |
 | Kitzur Shulchan Aruch | Leipzig 1924, checked against the Frankfurt printing and three other editions | Public domain |
 | Chofetz Chaim, with Be'er Mayim Chaim | Hebrew Wikisource, corrected on the first printing (Vilna 1873) | CC BY-SA 4.0 (Wikisource contributors) |
